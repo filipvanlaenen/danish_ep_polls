@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12.9% | 11.2–15.6% | 10.9–16.2% | 10.6–16.7% | 10.1–17.5% |
+| N/A | [Poll Average](average.html) | 14.4% | 11.9–16.1% | 11.5–16.5% | 11.2–16.9% | 10.7–17.6% |
+| [2–9 December 2026](2026-12-09-Epinion.html) | Epinion <br> Altinget and DR | 15.1% | 14.0–16.3% | 13.7–16.6% | 13.4–16.9% | 12.9–17.5% |
+| [2–8 December 2026](2026-12-08-Verian.html) | Verian <br> Berlingske | 12.3% | 11.3–13.4% | 11.1–13.7% | 10.8–14.0% | 10.4–14.5% |
 | [30 November–6 December 2026](2026-12-06-Voxmeter.html) | Voxmeter <br> Ritzau | 14.9% | 13.6–16.5% | 13.2–16.9% | 12.9–17.3% | 12.2–18.0% |
 | [23–29 November 2026](2026-11-29-Voxmeter.html) | Voxmeter <br> Ritzau | 13.3% | 12.0–14.8% | 11.7–15.2% | 11.3–15.5% | 10.7–16.3% |
 | [16–22 November 2026](2026-11-22-Voxmeter.html) | Voxmeter <br> Ritzau | 12.3% | 11.0–13.7% | 10.7–14.1% | 10.4–14.5% | 9.8–15.2% |
@@ -189,17 +191,17 @@ The following table shows the probability mass function per percentage block of 
 | 5.5–6.5% | 0% | 100% |  |
 | 6.5–7.5% | 0% | 100% |  |
 | 7.5–8.5% | 0% | 100% |  |
-| 8.5–9.5% | 0.1% | 100% |  |
-| 9.5–10.5% | 2% | 99.9% |  |
-| 10.5–11.5% | 14% | 98% |  |
-| 11.5–12.5% | 26% | 84% |  |
-| 12.5–13.5% | 22% | 58% | Median |
-| 13.5–14.5% | 14% | 36% |  |
-| 14.5–15.5% | 12% | 22% |  |
-| 15.5–16.5% | 7% | 10% |  |
-| 16.5–17.5% | 2% | 3% |  |
-| 17.5–18.5% | 0.4% | 0.5% |  |
-| 18.5–19.5% | 0% | 0% |  |
+| 8.5–9.5% | 0% | 100% |  |
+| 9.5–10.5% | 0.3% | 100% |  |
+| 10.5–11.5% | 5% | 99.7% |  |
+| 11.5–12.5% | 15% | 95% |  |
+| 12.5–13.5% | 15% | 80% |  |
+| 13.5–14.5% | 18% | 65% | Median |
+| 14.5–15.5% | 26% | 46% |  |
+| 15.5–16.5% | 16% | 21% |  |
+| 16.5–17.5% | 4% | 5% |  |
+| 17.5–18.5% | 0.6% | 0.6% |  |
+| 18.5–19.5% | 0% | 0.1% |  |
 | 19.5–20.5% | 0% | 0% |  |
 
 
@@ -212,6 +214,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 2 | 2–3 | 2–3 | 2–3 | 2–3 |
+| [2–9 December 2026](2026-12-09-Epinion.html) | Epinion <br> Altinget and DR | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
+| [2–8 December 2026](2026-12-08-Verian.html) | Verian <br> Berlingske | 2 | 2 | 2 | 2 | 2 |
 | [30 November–6 December 2026](2026-12-06-Voxmeter.html) | Voxmeter <br> Ritzau | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [23–29 November 2026](2026-11-29-Voxmeter.html) | Voxmeter <br> Ritzau | 2 | 2 | 2–3 | 2–3 | 2–3 |
 | [16–22 November 2026](2026-11-22-Voxmeter.html) | Voxmeter <br> Ritzau | 2 | 2 | 2 | 2 | 2 |
@@ -384,9 +388,9 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 0.2% | 100% |  |
-| 2 | 75% | 99.8% | Median |
-| 3 | 25% | 25% |  |
+| 1 | 0% | 100% |  |
+| 2 | 54% | 100% | Median |
+| 3 | 46% | 46% |  |
 | 4 | 0% | 0% |  |
 
 
